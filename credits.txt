@@ -1,9 +1,17 @@
 天倾：归脉 · 石井村
 地图、角色与场景设计取自本项目的石井村设定。游戏画面由运行时实时绘制。
-林洛的脸、眼、手及部分关节基于项目提供的「主角 · 全身 v016」模型调整。动作、战斗、服饰和发束在本作中重新制作。
+林洛的脸、眼、手及部分关节基于项目提供的「主角 · 全身 v016」模型调整。战斗、服饰和发束在本作中重新制作。
 天空、山岭、飞鸟、花瓣、天气与剑气拖尾改编自 EnjoyLura《剑游 · 凌虚》。
 部分植物、肌理、纹样、图标与卷轴插画由 ImageGen 辅助制作。音乐和环境声由 Web Audio 实时合成。
 Three.js、meshoptimizer 与字体许可见 fonts 目录中的 three-MIT.txt、meshoptimizer-MIT.txt、ink-OFL.txt、song-OFL.txt。
+
+收剑时的慢走、常规移动与疾跑取自动作捕捉素材 HOLD。
+HOLD: Humanoid Omniskill Loco-manipulation Dataset (2026), RAI Institute & Boston Dynamics
+https://github.com/rai-opensource/hold
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+S1_normal_walk_0, s0_jog_001, sprint_full_room_003
+Excerpts retargeted to Lin Luo, cropped, looped and adjusted for stride length, timing and terrain contact.
+拔剑疾跑根据已购入的 Sword sheath AnimSet 1.0 中的 run01_front 重定向并调整握剑、步幅及落脚。
 
 Surface textures from Poly Haven, CC0 1.0
 https://polyhaven.com/license
