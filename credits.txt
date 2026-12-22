@@ -5,13 +5,16 @@
 部分植物、肌理、纹样、图标与卷轴插画由 ImageGen 辅助制作。音乐和环境声由 Web Audio 实时合成。
 Three.js、meshoptimizer 与字体许可见 fonts 目录中的 three-MIT.txt、meshoptimizer-MIT.txt、ink-OFL.txt、song-OFL.txt。
 
-收剑时的慢走、常规移动与疾跑取自动作捕捉素材 HOLD。
+收剑时朝前的慢走、常规移动与疾跑取自动作捕捉素材 HOLD。
 HOLD: Humanoid Omniskill Loco-manipulation Dataset (2026), RAI Institute & Boston Dynamics
 https://github.com/rai-opensource/hold
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 S1_normal_walk_0, s0_jog_001, sprint_full_room_003
 Excerpts retargeted to Lin Luo, cropped, looped and adjusted for stride length, timing and terrain contact.
-拔剑疾跑根据已购入的 Sword sheath AnimSet 1.0 中的 run01_front 重定向并调整握剑、步幅及落脚。
+武当剑 WudangSword Animset 提供方向步态、跳跃、闪避、架势崩解及倒地动作。
+兰芳 LanFang Character 提供持剑待势、格挡和饮药动作。
+以上动作已重定向到林洛骨架，游戏根据移动速度、地形、手中道具和战斗判定调整姿势。
+跳跃落地与高处跌落的缓冲节奏参考 UE 示例 Manny 的 MM_Land，游戏包未包含该示例动作。
 
 Surface textures from Poly Haven, CC0 1.0
 https://polyhaven.com/license
